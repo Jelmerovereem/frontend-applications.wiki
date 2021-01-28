@@ -1,4 +1,7 @@
-Een React Hook laat je gebruik maken van React functies en features.  
+Een React Hook laat je gebruik maken van React functies en features.
+
+![](https://i.morioh.com/2934a8d84c.png)  
+[Bron](https://morioh.com/p/3671d1232dc6)
 
 ### useState
 In de `useState()` Hook kan je een waarde aanmaken die je kan updaten door middel van een event handler etc.  
