@@ -8,3 +8,4 @@
 * [Mijn React Componenten](https://github.com/Jelmerovereem/frontend-applications/wiki/Mijn-React-componenten)
 * [React met D3](https://github.com/Jelmerovereem/frontend-applications/wiki/React-met-D3)
 * [Mijn modules](https://github.com/Jelmerovereem/frontend-applications/wiki/Mijn-modules)
+* [Deploying mijn React app](https://github.com/Jelmerovereem/frontend-applications/wiki/Deploying-mijn-React-app)
