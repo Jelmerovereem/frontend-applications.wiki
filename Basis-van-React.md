@@ -4,6 +4,9 @@ Om een React app aan te maken run je `npx create-react-app` in je terminal. Deze
 ![](https://cdn.jsdelivr.net/gh/facebook/create-react-app@27b42ac7efa018f2541153ab30d63180f5fa39e0/screencast.svg)  
 _[Bron](https://create-react-app.dev/docs/getting-started/)_
 
+Na het verwijderen van onnodige bestanden en al het _bloed zweet en tranen_ ziet mijn mappen structuur er zo uit:  
+![](![image](https://user-images.githubusercontent.com/58043913/106119286-4dc80280-6155-11eb-93c2-4a3165f459c1.png))
+
 **JSX**  
 Jsx is een syntax extensie voor JavaScript die wordt aanbevolen om met React te gebruiken.  
 JSX maakt gebruik van "React elements", daar kom ik later nog op terug.
